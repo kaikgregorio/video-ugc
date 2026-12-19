@@ -1,0 +1,12 @@
+{
+  "name": "video-ugc",
+  "description": "Skill de vídeo UGC com IA (Muse Video 2 no Higgsfield).",
+  "owner": { "name": "video-ugc" },
+  "plugins": [
+    {
+      "name": "video-ugc",
+      "source": "./",
+      "description": "Vídeos UGC realistas com fala em português, gerados com o Muse Video 2 no Higgsfield."
+    }
+  ]
+}
