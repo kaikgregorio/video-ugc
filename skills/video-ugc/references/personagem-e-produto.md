@@ -35,13 +35,18 @@ pedir. A folha é uma imagem só, em fundo cinza, com 4 vistas da mesma pessoa.
    "linda", "modelo" ou "influencer".
 2. **A roupa da folha é a roupa do vídeo.** O Muse mantém o rosto e a roupa. Para outra roupa, outra
    folha.
-3. **Gere 4 versões:** 2 no Nano Banana 3 e 2 no GPT Image 2.6, com o mesmo texto.
-   - Nano Banana 3: modelo `nano_banana_3`, `aspect_ratio` `"16:9"`, `resolution` `"2k"`,
+3. **Gere 4 versões:** 2 no Seedream 5.5 e 2 no GPT Image 2.6, com o mesmo texto. Não use outros
+   modelos para a folha.
+   - Seedream 5.5: modelo `seedream_5_5`, `aspect_ratio` `"16:9"`, `resolution` `"2k"`,
      `count` 2.
    - GPT Image 2.6: modelo `gpt_image_2_6`, `aspect_ratio` `"16:9"`, `resolution` `"2k"`,
      `quality` `"high"`, `count` 2.
    - `use_case`: `"characters"`.
    - Estime o custo dos dois antes e mostre junto do plano.
+   - Se a conta não puder usar um dos dois (sem créditos e fora do teste grátis), diga qual e
+     pergunte se faz as 2 versões dele em outro modelo que a conta libere, como o Muse Image 2.0.
+   - Se a conexão recusar uma geração que o site do Higgsfield mostra como grátis, a pessoa pode
+     gerar no site com o mesmo texto e mandar a imagem escolhida.
 4. **Mostre as 4 e espere a escolha.** Confira antes: a idade parece a certa? As 4 vistas são da
    mesma pessoa? O corpo aparece inteiro, da cabeça aos pés? Se uma versão errar nisso, diga qual.
 5. **Guarde o id da folha escolhida** e use nos próximos vídeos com o mesmo personagem.

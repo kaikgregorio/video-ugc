@@ -76,7 +76,7 @@ Escolha pelo pedido. Se não der para saber, esta é a sua única pergunta.
      prompt.
    - **Personagem:** se a pessoa mandar fotos de quem aparece, use essas fotos. Se não mandar e o
      personagem for aparecer em mais de um vídeo, ou se ela pedir, faça a folha do personagem:
-     2 versões no Nano Banana 3 e 2 no GPT Image 2.6. Mostre as 4 com o custo antes e espere a
+     2 versões no Seedream 5.5 e 2 no GPT Image 2.6. Mostre as 4 com o custo antes e espere a
      escolha.
    - **Pessoa real:** foto de alguém real só entra se for a própria pessoa que pediu ou alguém que
      autorizou. Confirme uma vez.
