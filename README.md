@@ -86,6 +86,8 @@ codex mcp add higgsfield --url https://mcp.higgsfield.ai/mcp
 codex mcp login higgsfield
 ```
 
+**Caminho mais curto:** abra [chatgpt.com/plugins](https://chatgpt.com/plugins), busque Higgsfield, clique em Instalar plugin e, na tela do Higgsfield, em Continuar para entrar na sua conta. O plugin também aparece no Codex, no app para computador e no terminal (`/plugins`).
+
 ## 3. Peça o vídeo
 
 Escreva no chat o que você quer. A skill:

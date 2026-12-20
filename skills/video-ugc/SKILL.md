@@ -25,7 +25,9 @@ aparecerem, explique como conectar e pare:
   Higgsfield. Tipo: Streamable HTTP. URL: `https://mcp.higgsfield.ai/mcp`. Salve, clique em
   Restart e depois em Authenticate para entrar na conta do Higgsfield. No terminal:
   `codex mcp add higgsfield --url https://mcp.higgsfield.ai/mcp` e depois
-  `codex mcp login higgsfield`.
+  `codex mcp login higgsfield`. Caminho mais curto: em chatgpt.com/plugins, busque Higgsfield,
+  clique em Instalar plugin e, na tela do Higgsfield, em Continuar para entrar na conta. O plugin
+  também aparece no Codex, no app para computador e no terminal (`/plugins`).
 - **ChatGPT (chat):** abra higgsfield.ai/mcp e clique em "Add Higgsfield plugin".
 
 Não tente gerar por outro caminho e nunca peça senha ou chave de API.
