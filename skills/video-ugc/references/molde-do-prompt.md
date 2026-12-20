@@ -1,14 +1,22 @@
-# Molde do prompt (30 s, vertical 9:16, uma pessoa)
+# Moldes do prompt
 
-Preencha os colchetes. As instruções ficam em inglês e as falas em português. O prompt inteiro tem
-de 300 a 450 palavras.
+Dois formatos: a criadora falando para o celular (30 s) e o momento real (15 s). Preencha os
+colchetes. As instruções ficam em inglês e as falas em português. Tudo brasileiro: lugar, estação,
+objetos, sons e falas, nunca uma tradução.
+
+## Molde 1: criadora falando para o celular (30 s, vertical 9:16, uma pessoa)
+
+O prompt inteiro tem de 300 a 450 palavras. As linhas entre colchetes que começam com "Se" só
+entram quando houver imagem de referência.
 
 ```
 Vertical 9:16 UGC phone video, 30 seconds, one continuous shot, no cuts. [Tipo: a quick tip video / a product review / a "get ready with me" video / a cooking video]: the phone [leans against X at face height / is propped on Y / is held in her hand at arm's length]. The phone stays still except a small wobble when [ação]. It reads as an ordinary person's Instagram video filmed at [lugar], not an ad.
 
-Setting: [lugar, cidade, momento do dia]. [4 ou 5 objetos concretos, com cor e material]. [Luz: uma fonte natural e uma artificial]. Phone-camera look: light sharpening, flat HDR, a little noise in the shadows, light compression, natural colors.
+Setting: [lugar, cidade, momento do dia]. [4 ou 5 objetos concretos, com cor e material]. [Luz: uma fonte natural e uma artificial]. Phone-camera look: light sharpening, flat HDR, a little noise in the shadows, light compression, natural colors. Leave the background alive.
 
-[Her/Him]: [Nome], [idade], Brazilian, [cabelo], [pele com 2 ou 3 imperfeições], [roupa], [acessório]. [Pronúncias, se houver: She says "X" as ...]. [She/He] speaks Brazilian Portuguese with a natural [cidade ou estado] accent, in a casual, chatty tone, like talking to a friend. [She/He] starts talking at the very first second.
+[Se houver foto do produto: The [produto] from @Image1, [cor, material, tamanho]. Keep the [produto] exactly as in @Image1. Um close por detalhe pequeno: Keep the [detalhe] exactly as in @Image2.]
+
+[Her/Him]: [Nome], [idade], Brazilian, [cabelo], [pele com 2 ou 3 imperfeições], [roupa gasta], [acessório]. [Se houver folha ou foto: [She/He] is the [woman/man] in @Image[N]: same face, eyes, skin, hair and [roupa] (ignore the grey studio backdrop and the several views, it is only [her/his] reference).] [Pronúncias, se houver: She says "X" as ...]. [She/He] speaks Brazilian Portuguese with a natural [cidade ou estado] accent, in a casual, chatty tone, like talking to a friend. [She/He] starts talking at the very first second.
 
 0-5s: [no meio de uma ação quando o vídeo começa]: "[gancho]"
 5-11s: [ação]: "[motivo ou credencial]"
@@ -17,12 +25,14 @@ Setting: [lugar, cidade, momento do dia]. [4 ou 5 objetos concretos, com cor e m
 24-27s: [ação]: "[veredito curto, de 5 a 8 palavras]"
 27-30s: [ação que continua, sem fala: sorri, guarda o produto, olha para a lente], without speaking.
 
+[Se o produto chega perto da lente: Autofocus hunts once when [she/he] brings the [produto] close to the lens.]
+
 Human details: natural blinking, small breaths between lines, uneven pacing, little hesitations, a quick lip press before speaking. Lip movement matches the Portuguese speech exactly. No beauty filter, no airbrushed skin.
 
 Audio: [her/his] voice only, in Brazilian Portuguese, on a phone mic in [lugar] with [acústica]. [2 ou 3 sons do lugar]. No music. No subtitles, captions, text or logos.
 ```
 
-## Exemplo com produto (65 palavras faladas)
+## Exemplo de criadora com produto (65 palavras faladas)
 
 ```
 Vertical 9:16 UGC phone video, 30 seconds, one continuous shot, no cuts. A quick hair tip video: the phone leans against the bedroom mirror on a dresser at face height. The phone stays still except a small wobble when she bumps the dresser. It reads as an ordinary girl's Instagram video filmed at home, not an ad.
@@ -43,7 +53,7 @@ Human details: natural blinking, small breaths between lines, uneven pacing, lit
 Audio: her voice only, in Brazilian Portuguese, on a phone mic in a small bedroom with soft furniture. The rip of the velcro roller, a dog barking far away, a car passing outside. No music. No subtitles, captions, text or logos.
 ```
 
-## Exemplo testado (história, sem produto)
+## Exemplo de criadora testado (história, sem produto)
 
 Gerado no Higgsfield em 18/12/2026. Saiu em plano único, com as 5 falas no tempo. A última fala
 ("E eu liguei, tá?") saiu duas vezes, porque o final tinha só 1,5 s sem fala. Por isso a regra
@@ -68,6 +78,51 @@ Human details: natural blinking, small breaths between lines, uneven pacing, lit
 Audio: her voice only, in Brazilian Portuguese, on a phone mic in a small tiled bathroom with a slight echo. The low hum of the exhaust fan, the soft taps of the brush and the click of the lipstick cap, a motorbike passing far outside the window. No music. No subtitles, captions, text or logos.
 ```
 
+## Molde 2: momento real (15 s, vertical 9:16, duas vozes)
+
+Alguém filma e a pessoa reage ao produto: presente, unboxing, primeira prova, surpresa. Quem filma
+fica fora do quadro e também fala. O prompt inteiro tem de 450 a 600 palavras. Imagens: primeiro as
+fotos do produto, por último a folha ou a foto do personagem.
+
+```
+An unguarded fifteen seconds of real life. Candid vertical phone footage, the kind of clip [quem filma: her boyfriend / her sister / his best friend] films for [his/her] own camera roll, with the specificity and immediacy of a superb fly-on-the-wall documentary. [Lugar exato: tipo de casa, bairro e cidade] on a [dia da semana e hora] in [mês], [detalhe da época: calor, véspera de feriado]. [Nome], [idade], Brazilian, is the [woman/man] in @Image[N]: same face, eyes, skin, hair and [roupa] (ignore the grey studio backdrop and the several views, it is only [her/his] reference). [Posição e o que está fazendo], [detalhes gastos: cabelo, roupa, unhas, pele]. [Quem filma] films [her/him] from [onde] and stays off camera. Honest handheld footage, one slightly misjudged zoom in.
+
+[Onde está o produto e como ele é]. Keep the [produto] exactly as in @Image1. [Parte escondida ou detalhe] from @Image[N]: [descrição]. Keep the [detalhe] exactly as in @Image[N].
+
+[Luz comum da casa], [4 ou 5 objetos e bagunça de verdade, da época]. Honest unretouched skin, [2 imperfeições], [textura da roupa]. Leave the background alive. Framing responds to [her/him] a fraction late. Autofocus hunts once when [she/he] pushes the [produto] towards the lens. No poses, no presenting to camera, no theatrical acting.
+
+Live sound: [3 ou 4 sons concretos do lugar]. Intelligible Brazilian Portuguese dialogue with a natural [cidade] accent, two distinct natural voices, [his/her] closer and louder because [he/she] is holding the phone, accurate lip sync, no soundtrack or narration. The quoted lines happen once each, in order, casually, as if just thought of. Keep the hesitation and breaths. Let one reply start on the tail of a laugh.
+
+0-4 s: [ação com o produto ainda fechado], and says: "[fala curta]" [Quem filma] answers, [jeito]: "[fala curta]"
+4-9 s: [ação que revela o produto]. [She/He] goes quiet, breathes in: "[uma ou duas palavras]"
+9-15 s: [ação com o detalhe perto da lente]. [Reação], and says: "[fala curta]" then [gesto espontâneo], the phone shakes.
+
+They carry on with what they are doing as recording stops. Natural motion, ordinary exposure, no slow motion, titles, subtitles, logos or camera interface.
+```
+
+### Exemplo de momento real: o presente da Carol (17 palavras faladas)
+
+Adaptado ao Brasil a partir de um vídeo francês de um urso de presente com um colar escondido. Nada
+foi traduzido: virou um Natal carioca no calor, com uma capivara de pelúcia e falas de casal
+brasileiro. Imagens: `@Image1` a capivara fechada, `@Image2` a capivara aberta com a caixinha,
+`@Image3` o close do colar, `@Image4` a folha da Carol.
+
+```
+An unguarded fifteen seconds of real life. Candid vertical phone footage, the kind of clip a boyfriend films for his own camera roll, with the specificity and immediacy of a superb fly-on-the-wall documentary. A small apartment in Méier, in the north zone of Rio de Janeiro, on a hot Tuesday night in December, a few days before Christmas. Carol, 24, Brazilian, is the woman in @Image4: same face, eyes, skin, curly hair in a pink scrunchie and faded lilac t-shirt (ignore the grey studio backdrop and the several views, it is only her reference). She sits cross-legged on a worn beige fabric sofa, curly hair piled in a messy high bun with frizz and loose curls stuck to her neck from the heat, faded oversized lilac t-shirt with a cracked print, grey pajama shorts, chipped red nail polish, a faint bikini tan line on her shoulder. Her boyfriend films her from the other end of the sofa and stays off camera. Honest handheld footage, one slightly misjudged zoom in.
+
+On her lap: the plush capybara from @Image1, caramel-brown and soft, with a thin red ribbon around its neck. Keep the capybara exactly as in @Image1. Hidden in a zipper pouch on its belly is the small red velvet box from @Image2 with the gold name necklace from @Image3: a fine gold chain with the name "Carol" in connected cursive gold letters. Keep the necklace exactly as in @Image3.
+
+Cold white LED ceiling light, a standing fan oscillating beside the sofa, a small plastic Christmas tree with blinking coloured lights on the TV rack, torn Christmas wrapping paper and a crumpled paper gift bag on the floor, two glasses of soda with melting ice on a small plastic side table, a mosquito-repellent plug glowing on the wall socket. Honest unretouched skin, a little shine on her forehead from the heat, faint acne marks on her jaw. Leave the background alive. Framing responds to her a fraction late. Autofocus hunts once when she pushes the capybara towards the lens. No poses, no presenting to camera, no theatrical acting.
+
+Live sound: the standing fan whirring and clicking as it turns, a neighbour's TV soap opera muffled through the wall, a motorbike passing in the street below, the zip of the pouch opening. Intelligible Brazilian Portuguese dialogue with a natural Rio de Janeiro accent, two distinct natural voices, his closer and louder because he is holding the phone, accurate lip sync, no soundtrack or narration. The quoted lines happen once each, in order, casually, as if just thought of. Keep the hesitation and breaths. Let one reply start on the tail of a laugh.
+
+0-4 s: She turns the capybara in her hands, amused and a little suspicious, and says: "Uma capivara? Amor, tu tá maluco..." He answers, trying not to laugh: "Abre a barriguinha dela."
+4-9 s: She finds the zipper on its belly, pulls it open and sees the small red velvet box with the necklace inside. She goes quiet, breathes in: "Peraí..."
+9-15 s: She lifts the chain with two fingers, the gold name "Carol" turns in the light close to the lens. She laughs, covers her mouth with the back of her hand and says: "É o meu nome?! Seu bobo..." then shoves his knee off-frame, the phone shakes.
+
+They carry on with what they are doing as recording stops. Natural motion, ordinary exposure, no slow motion, titles, subtitles, logos or camera interface.
+```
+
 ## Padrão por nicho
 
 Use quando o pedido não disser quem fala ou onde. Troque à vontade se o pedido sugerir outra coisa.
@@ -89,3 +144,13 @@ Use quando o pedido não disser quem fala ou onde. Troque à vontade se o pedido
 
 Em saúde, finanças e qualquer nicho com promessa de resultado: nada de cura, ganho garantido ou
 antes e depois que o produto não comprova.
+
+## Momento real: situações que funcionam
+
+- Presente de aniversário, de Dia dos Namorados (12 de junho), de Dia das Mães ou de Natal.
+- Encomenda que chegou: abrir a caixa na sala ou no portão.
+- Primeira prova: o primeiro gole, a primeira mordida, o primeiro uso.
+- Surpresa para alguém da família: mãe, avó, irmão.
+
+Quem filma: namorado ou namorada, irmã, amiga, filho. Quem filma provoca, ri e responde; quem aparece
+reage.

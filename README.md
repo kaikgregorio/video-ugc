@@ -1,8 +1,12 @@
 # video-ugc
 
-Uma skill que faz vídeos UGC realistas com IA: uma pessoa falando português para o celular, no
-jeito de Reels e TikTok. Você diz o que quer numa frase, e o Claude ou o Codex escreve o roteiro,
-monta o prompt e gera o vídeo no Higgsfield com o modelo Muse Video 2.
+Uma skill que faz vídeos UGC realistas com IA, falados em português do Brasil, em dois formatos:
+uma pessoa falando para o celular, no jeito de Reels e TikTok, ou um momento real filmado por outra
+pessoa, como alguém abrindo um presente. Você diz o que quer numa frase, e o Claude ou o Codex
+escreve o roteiro, monta o prompt e gera o vídeo no Higgsfield com o modelo Muse Video 2.
+
+Pode mandar fotos do produto e do personagem para eles saírem iguais no vídeo. Sem foto do
+personagem, a skill cria uma folha de referência dele em 4 versões para você escolher.
 
 Você não precisa escrever prompt. Exemplo de pedido:
 
@@ -12,8 +16,9 @@ Você não precisa escrever prompt. Exemplo de pedido:
 
 - **Claude Code** (no app do Claude para computador, planos Pro e acima) **ou Codex** (no app do
   ChatGPT para computador, em todos os planos do ChatGPT).
-- **Uma conta no Higgsfield com créditos.** Um vídeo de 30 s custa 30 créditos hoje. A skill mostra
-  o custo e pede o seu ok antes de gerar.
+- **Uma conta no Higgsfield com créditos.** Hoje, um vídeo de 30 s custa 30 créditos, um de 15 s
+  custa 15, e as 4 versões da folha do personagem custam 5,5. A skill mostra o custo e pede o seu
+  ok antes de gerar.
 
 ## 1. Instale a skill
 
@@ -92,10 +97,12 @@ codex mcp login higgsfield
 
 Escreva no chat o que você quer. A skill:
 
-1. entende o pedido e completa o que faltar pelo padrão do seu nicho;
-2. mostra quem fala, onde, as falas e o custo, e pede o seu ok;
-3. gera o vídeo de 30 s, vertical, no Muse Video 2;
-4. entrega e diz o que conferir antes de postar.
+1. entende o pedido, escolhe o formato e completa o que faltar pelo padrão do seu nicho;
+2. usa as fotos que você mandar do produto e do personagem, ou cria a folha do personagem;
+3. mostra quem aparece, onde, as falas e o custo, e pede o seu ok;
+4. gera o vídeo vertical no Muse Video 2: 30 s com uma pessoa falando para o celular, ou 15 s no
+   momento real;
+5. entrega e diz o que conferir antes de postar.
 
 Para adaptar ao seu nicho, diga no pedido quem fala, para quem e o que quer que o público faça no
 fim. Exemplos:
@@ -103,6 +110,8 @@ fim. Exemplos:
 - "Uma personal de 30 anos mostrando o erro mais comum no agachamento, para iniciantes."
 - "Um review do meu sérum de vitamina C, falando que dura 3 meses e custa 89 reais."
 - "Uma mãe contando o truque que fez o filho dormir mais cedo, pedindo para comentar EU QUERO."
+- "Uma menina abrindo o presente de Natal que o namorado deu, com ele filmando." (mande as fotos do
+  produto junto)
 
 ## Uso responsável
 

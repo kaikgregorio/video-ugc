@@ -1,6 +1,6 @@
 ---
 name: video-ugc
-description: Gera vídeos UGC realistas com fala em português (uma pessoa falando para o celular, no estilo Reels e TikTok) com o Muse Video 2, da Meta, direto no Higgsfield. Use quando pedirem um vídeo UGC, um anúncio que não parece anúncio, um depoimento, uma dica, um review, um vídeo "de criadora" ou "de influencer" feito com IA, ou um vídeo vertical de alguém falando sobre um produto, serviço ou assunto de qualquer nicho. Use também quando citarem Muse Video, Muse 2 ou Higgsfield. A pessoa só descreve o que quer; a skill escreve o roteiro, monta o prompt e gera o vídeo.
+description: Gera vídeos UGC realistas com fala em português do Brasil com o Muse Video 2, da Meta, direto no Higgsfield. Dois formatos - uma pessoa falando para o celular, no estilo Reels e TikTok, ou um momento real filmado por outra pessoa, como alguém abrindo um presente. Aceita fotos do produto e fotos do personagem, e monta a folha de referência do personagem para ele sair igual em todos os vídeos. Use quando pedirem um vídeo UGC, um anúncio que não parece anúncio, um depoimento, uma dica, um review, um unboxing, uma reação a um presente, um vídeo "de criadora" ou "de influencer" feito com IA, ou um vídeo vertical de alguém mostrando ou falando de um produto, serviço ou assunto de qualquer nicho. Use também quando citarem Muse Video, Muse 2 ou Higgsfield. A pessoa só descreve o que quer; a skill escreve o roteiro, monta o prompt e gera o vídeo.
 ---
 
 # Vídeo UGC com IA (Muse Video 2 no Higgsfield)
@@ -9,14 +9,20 @@ Quem usa esta skill não escreve prompt. A pessoa diz o que quer numa frase, por
 de uma nutricionista dando uma dica de café da manhã para quem tem pressa", e você faz o resto:
 roteiro, prompt, geração e entrega. Fale com ela em português simples, sem termos técnicos.
 
-Arquivos de apoio, para ler quando for escrever o roteiro:
-- `references/molde-do-prompt.md`: o molde do prompt, dois exemplos e o padrão de cena por nicho.
+A ideia que guia tudo: não peça ao modelo uma imagem bonita. Descreva um momento da vida real,
+filmado por alguém que estava lá.
+
+Arquivos de apoio, para ler quando for escrever:
+- `references/molde-do-prompt.md`: os moldes dos dois formatos, exemplos e o padrão de cena por
+  nicho.
 - `references/fala-brasileira.md`: como o criador brasileiro fala e como escrever as falas.
+- `references/personagem-e-produto.md`: a folha do personagem e as fotos do personagem e do
+  produto.
 
 ## Antes de tudo: o Higgsfield está conectado?
 
-Você precisa das ferramentas do Higgsfield nesta conversa (gerar vídeo e estimar custo). Se elas não
-aparecerem, explique como conectar e pare:
+Você precisa das ferramentas do Higgsfield nesta conversa (gerar vídeo e imagem e estimar custo). Se
+elas não aparecerem, explique como conectar e pare:
 - **Claude:** Personalizar → Plugins (ou claude.ai/customize/connectors) → Adicionar → Adicionar
   conector personalizado. Em URL do servidor, cole `https://mcp.higgsfield.ai/mcp` e clique em
   Continuar. No nome, escreva Higgsfield e clique em Adicionar. Clique em Conectar e, na tela do
@@ -32,40 +38,104 @@ aparecerem, explique como conectar e pare:
 
 Não tente gerar por outro caminho e nunca peça senha ou chave de API.
 
+## Sempre Brasil
+
+Tudo no vídeo é brasileiro: cidade e bairro, estação do ano, casa, objetos, comida, sons, gírias e
+jeito de falar. Quando a ideia vier de um vídeo ou de um roteiro de fora, adapte a situação para o
+Brasil. Nunca traduza ao pé da letra.
+- As estações são as daqui: dezembro é verão, com calor, ventilador ligado e roupa leve; junho é
+  frio no Sul e no Sudeste.
+- As datas são as daqui: Dia dos Namorados em 12 de junho, Dia das Mães em maio, Natal no calor,
+  festa junina, Black Friday.
+- A casa é a daqui: luz branca de LED no teto, ventilador, sofá de tecido, rack com TV, roupa no
+  varal, repelente na tomada.
+- As falas são as que um brasileiro diria naquela hora, não a frase original traduzida.
+
+## Os dois formatos
+
+| | Criadora falando para o celular | Momento real |
+|---|---|---|
+| Serve para | dica, review, depoimento, tutorial, achadinho | presente, unboxing, primeira prova, surpresa, reação |
+| Quem filma | a própria pessoa, com o celular apoiado ou na mão | outra pessoa, que fica fora do quadro |
+| Duração | 30 s | 15 s |
+| Vozes | uma | duas: quem aparece e quem filma |
+| Falas | 5 blocos com fala e 3 s finais sem fala | 3 blocos com falas curtas, às vezes inacabadas |
+| Final | uma ação sem fala | um gesto espontâneo, e a gravação para no meio da vida |
+
+Escolha pelo pedido. Se não der para saber, esta é a sua única pergunta.
+
 ## Fluxo
 
-1. **Entenda o pedido.** Tire da frase: assunto ou produto, nicho, quem fala, objetivo (vender,
-   ensinar, contar, opinar) e o que o público deve fazer no fim. O que faltar, decida você pelo
-   padrão do nicho (`molde-do-prompt.md`). Faça no máximo uma pergunta, e só quando a resposta muda
-   o vídeo, como o nome do produto que aparece na mão. Nunca faça questionário.
-2. **Escreva o roteiro** com as regras abaixo e os dois arquivos de apoio.
-3. **Mostre o plano numa mensagem curta e peça o ok**, com o custo:
-   - quem fala, em uma linha, e onde, em outra;
+1. **Entenda o pedido.** Tire da frase: formato, assunto ou produto, nicho, quem aparece, objetivo
+   (vender, ensinar, contar, opinar, emocionar) e o que o público deve fazer no fim. O que faltar,
+   decida você pelo padrão do nicho (`molde-do-prompt.md`). Faça no máximo uma pergunta, e só quando
+   a resposta muda o vídeo. Nunca faça questionário.
+2. **Junte as referências** (`personagem-e-produto.md`):
+   - **Produto:** se ele precisa sair igual ao de verdade, peça as fotos: uma por parte e um close
+     por detalhe pequeno (logo, rótulo, gravação). Sem foto, descreva o produto em detalhe no
+     prompt.
+   - **Personagem:** se a pessoa mandar fotos de quem aparece, use essas fotos. Se não mandar e o
+     personagem for aparecer em mais de um vídeo, ou se ela pedir, faça a folha do personagem:
+     2 versões no Nano Banana 3 e 2 no GPT Image 2.6. Mostre as 4 com o custo antes e espere a
+     escolha.
+   - **Pessoa real:** foto de alguém real só entra se for a própria pessoa que pediu ou alguém que
+     autorizou. Confirme uma vez.
+3. **Escreva o roteiro** com as regras abaixo e os arquivos de apoio.
+4. **Mostre o plano numa mensagem curta e peça o ok**, com o custo:
+   - quem aparece e, no momento real, quem filma;
+   - onde e quando, em uma linha;
    - as falas com os segundos;
-   - "30 s, vertical 9:16, Muse Video 2. Custa X créditos. Posso gerar?"
+   - "15 s (ou 30 s), vertical 9:16, Muse Video 2. Custa X créditos. Posso gerar?"
 
    Pegue o custo com a ferramenta de estimar custo do Higgsfield, usando os mesmos parâmetros da
    geração. Se a pessoa já disse para gerar direto, não pergunte: gere.
-4. **Monte o prompt** com o molde: instruções em inglês e falas em português. Não mostre o prompt,
-   a não ser que peçam.
-5. **Gere** com a ferramenta de gerar vídeo do Higgsfield:
+5. **Monte o prompt** com o molde do formato: instruções em inglês e falas em português. Cite cada
+   imagem como `@Image1`, `@Image2`... na mesma ordem em que ela entra nas referências: primeiro as
+   fotos do produto, por último a folha ou a foto do personagem. Não mostre o prompt, a não ser que
+   peçam.
+6. **Gere** com a ferramenta de gerar vídeo do Higgsfield:
    - modelo `muse_video_2_0`;
    - `aspect_ratio`: `"9:16"`;
-   - `duration`: `30`. Sempre informe, porque o padrão do modelo é 5 s;
+   - `duration`: `30` para a criadora e `15` para o momento real. Sempre informe, porque o padrão
+     do modelo é 5 s;
    - `prompt`: o prompt montado;
+   - `medias`: as imagens com o papel `image_references`, na ordem das `@Image` (até 20). Use o id
+     da imagem enviada (ferramenta de upload) ou da imagem gerada;
    - uma chamada por versão. Para duas versões, faça duas chamadas.
 
    Se a ferramenta perguntar algo, como pagar com créditos ou com gerações grátis, repasse a
-   pergunta à pessoa e siga a resposta dela.
-6. **Entregue.** O vídeo leva de 1 a 4 minutos. Quando ficar pronto, mostre o vídeo ou o link e diga
-   em uma linha o que conferir: voz, boca acompanhando a fala, mãos e os últimos segundos.
-7. **Ofereça o próximo passo** em uma linha: outra versão, uma continuação para chegar a 1 minuto ou
-   refazer o final.
+   pergunta à pessoa e siga a resposta dela. Se faltar crédito, diga quanto custa e pare.
+7. **Entregue.** O vídeo leva de 1 a 4 minutos. Quando ficar pronto, mostre o vídeo ou o link e diga
+   em uma linha o que conferir: voz, boca acompanhando a fala, mãos, produto igual às fotos e os
+   últimos segundos.
+8. **Ofereça o próximo passo** em uma linha: outra versão, uma continuação ou refazer o final. Para
+   um resultado bem específico, conte com 2 ou 3 tentativas: o modelo varia de uma para outra.
 
-## Regras do roteiro
+## Regras de realismo (os dois formatos)
 
-O Muse Video 2 aprendeu com uma quantidade enorme de vídeos de gente comum falando para o celular.
+O Muse Video 2 aprendeu com uma quantidade enorme de vídeos de gente comum filmando a própria vida.
 Quanto mais o prompt parece a descrição de um desses vídeos, mais real fica o resultado.
+
+- **Lugar e momento exatos:** bairro e cidade, dia da semana, hora do dia e mês. Nunca "um
+  apartamento aconchegante".
+- **Detalhes gastos e específicos:** camiseta desbotada, esmalte descascado, fios soltos, marquinha
+  de biquíni, chinelo gasto. Tudo novo e limpo parece falso.
+- **Pessoa comum:** nome, idade, origem, cabelo, roupa e 2 ou 3 imperfeições de pele. Nunca "linda"
+  ou "modelo". O prompt pede "No beauty filter, no airbrushed skin" ou "Honest unretouched skin".
+- **Fundo vivo:** luz comum da casa, 4 ou 5 objetos concretos com cor e material, alguma bagunça de
+  verdade, e a frase "Leave the background alive."
+- **Falha de câmera específica.** "Câmera tremida" sozinho não funciona. Celular apoiado: treme de
+  leve quando ela esbarra no apoio. Celular na mão de outra pessoa: o enquadramento acompanha um
+  pouco atrasado, um zoom sai errado, e o foco procura uma vez quando o produto chega perto da
+  lente.
+- **Ninguém atua.** Ninguém posa nem apresenta o produto como num anúncio. A criadora fala com a
+  câmera como fala com uma amiga; no momento real, ninguém olha para a câmera para vender.
+- **Som do lugar:** 2 a 4 sons concretos. Termine com "No music. No subtitles, captions, text or
+  logos." A trilha, se houver, entra na edição.
+- **Forma positiva:** descreva o que deve aparecer, não o que deve faltar. As exceções são a linha
+  final do áudio e a frase final do momento real.
+
+## Roteiro da criadora falando para o celular (30 s)
 
 - **Uma cena de 30 s, um plano só, sem cortes**, com o celular apoiado ou na mão.
 - **Cinco blocos com fala e um final sem fala:** 0-5, 5-11, 11-18, 18-24 e 24-27 s, depois 27-30 s
@@ -84,17 +154,27 @@ Quanto mais o prompt parece a descrição de um desses vídeos, mais real fica o
   - Siglas e palavras em inglês ganham a pronúncia no bloco da pessoa, antes da linha do tempo:
     `She says "UGC" as three letters, "u, gê, cê".` Se a instrução vier depois da fala, o modelo
     pode ler a instrução como fala.
-- **A pessoa** tem nome, idade, origem, cabelo, roupa e 2 ou 3 imperfeições de pele, e o prompt pede
-  "No beauty filter, no airbrushed skin".
-- **O lugar** é vivido, com 4 ou 5 objetos concretos, luz real e a linha de câmera de celular.
-- **Áudio:** só a voz e 2 ou 3 sons do lugar. Termine sempre com "No music. No subtitles,
-  captions, text or logos." A trilha, se houver, entra na edição.
-- **Forma positiva:** descreva o que deve aparecer, não o que deve faltar. A única exceção é a linha
-  final do áudio.
+
+## Roteiro do momento real (15 s)
+
+- **Quem filma fica fora do quadro e também fala.** A voz dele é mais alta e mais perto, porque é
+  ele que segura o celular.
+- **Três blocos:** 0-4, 4-9 e 9-15 s. Cada um tem uma ação física e uma fala curta entre aspas.
+- **Falas curtas**, de 1 a 8 palavras, às vezes inacabadas: "Peraí...", "Tu tá maluco?". De 12 a 25
+  palavras no total, somando as duas vozes.
+- **Cada fala acontece uma vez, na ordem**, como se a pessoa tivesse acabado de pensar. Peça
+  hesitação, respiração e uma fala que começa no fim de uma risada.
+- **O produto aparece por uma ação**, não por apresentação: ela gira, abre, descobre, aproxima da
+  lente.
+- **Termina num gesto espontâneo**, como empurrar o joelho de quem filma, e o celular treme. O
+  prompt fecha com "They carry on with what they are doing as recording stops."
+- **A cena é o que segura o vídeo até o fim:** uma provocação, uma surpresa, uma reação de verdade.
+  O prompt dá o realismo; a ideia da cena é sua.
 
 ## Vídeo de 1 minuto (continuação)
 
-Faça a primeira cena de 30 s e depois uma segunda que continua dela.
+Vale para a criadora falando para o celular. Faça a primeira cena de 30 s e depois uma segunda que
+continua dela.
 
 1. **Pegue o último quadro bom da cena 1 e de 10 a 12 s da voz**, um trecho sem outros sons fortes.
    - Com terminal (Claude Code ou Codex):
@@ -129,7 +209,8 @@ Gerar duas versões do mesmo roteiro também ajuda, porque a fala varia de uma v
 ## O que você não consegue conferir
 
 Você não ouve o vídeo. Diga para a pessoa ouvir antes de postar e conferir sotaque, voz, boca
-acompanhando a fala, mãos e objetos.
+acompanhando a fala, mãos, objetos e se o produto saiu igual às fotos. Letra pequena, como um nome
+gravado ou um rótulo, quase nunca sai legível.
 
 ## Uso responsável
 
