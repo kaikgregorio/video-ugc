@@ -17,9 +17,10 @@ Arquivos de apoio, para ler quando for escrever o roteiro:
 
 Você precisa das ferramentas do Higgsfield nesta conversa (gerar vídeo e estimar custo). Se elas não
 aparecerem, explique como conectar e pare:
-- **Claude:** Configurações → Conectores → Adicionar conector personalizado. Nome: Higgsfield.
-  URL: `https://mcp.higgsfield.ai/mcp`. Clique em Conectar, entre na conta do Higgsfield e ative o
-  conector na conversa.
+- **Claude:** Personalizar → Plugins (ou claude.ai/customize/connectors) → Adicionar → Adicionar
+  conector personalizado. Em URL do servidor, cole `https://mcp.higgsfield.ai/mcp` e clique em
+  Continuar. No nome, escreva Higgsfield e clique em Adicionar. Clique em Conectar e, na tela do
+  Higgsfield, em Continuar para entrar na conta. Depois ative o conector na conversa.
 - **Codex (app do ChatGPT para computador):** Configurações → MCP servers → Add server. Nome:
   Higgsfield. Tipo: Streamable HTTP. URL: `https://mcp.higgsfield.ai/mcp`. Salve, clique em
   Restart e depois em Authenticate para entrar na conta do Higgsfield. No terminal:

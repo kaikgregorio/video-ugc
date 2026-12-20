@@ -61,12 +61,12 @@ A pessoa pediu para instalar esta skill. Faça assim:
 
 ## 2. Conecte o Higgsfield
 
-**Claude:** Configurações → Conectores → Adicionar conector personalizado.
+**Claude:** Personalizar → Plugins (ou [claude.ai/customize/connectors](https://claude.ai/customize/connectors)) → Adicionar → Adicionar conector personalizado.
 
-- Nome: `Higgsfield`
-- URL: `https://mcp.higgsfield.ai/mcp`
+- URL do servidor: `https://mcp.higgsfield.ai/mcp`, depois clique em Continuar
+- Nome: `Higgsfield`, depois clique em Adicionar
 
-Clique em Conectar e entre na sua conta do Higgsfield. Não precisa de chave de API.
+Clique em Conectar e, na tela do Higgsfield, em Continuar para entrar na sua conta. Não precisa de chave de API.
 
 **Codex (app do ChatGPT para computador):** Configurações → MCP servers → Add server.
 
