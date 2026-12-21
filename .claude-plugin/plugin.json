@@ -1,7 +1,7 @@
 {
   "name": "video-ugc",
-  "description": "Vídeos UGC realistas com fala em português, gerados com o Muse Video 2 no Higgsfield. Você diz o que quer; a skill escreve o roteiro e o prompt e gera o vídeo.",
-  "version": "1.0.0",
+  "description": "Vídeos UGC realistas com fala em português, gerados com o Muse Video 2 no Higgsfield e editados com legenda. Você diz o que quer; a skill faz o briefing do produto, escreve o roteiro de indicação, gera e edita o vídeo.",
+  "version": "1.1.0",
   "author": { "name": "video-ugc" },
   "keywords": ["ugc", "video", "higgsfield", "muse", "reels", "tiktok"]
 }

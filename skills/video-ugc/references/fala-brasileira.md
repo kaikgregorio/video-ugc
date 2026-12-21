@@ -46,8 +46,9 @@ Também funcionam:
 ## Como fecha
 
 - Mais da metade dos virais termina sem pedido: num veredito, numa piada ou no próprio conteúdo.
-- Quando há pedido, ele é curto: "me conta aqui embaixo", "comenta QUERO que eu te mando o link",
-  "tá na sacolinha".
+- Quando há pedido, ele é curto e soa como quem gostou e indica: "me conta aqui embaixo", "se você
+  também [dor], vale testar", "deixei aqui embaixo onde eu comprei", "tá na sacolinha, se quiser".
+  Nada de "compre", "aproveite", "corre" ou "clique no link" (`roteiro-de-indicacao.md`).
 - No Muse, a última fala é uma frase curta só, e os 3 s finais ficam sem fala.
 
 ## Molde de falas (30 s, uma pessoa, produto na mão)
@@ -57,7 +58,7 @@ Também funcionam:
 | 0-5 s | Gancho | 12 a 14 | "Se a sua franja amanhece amassada todo dia, olha esse truque aqui." |
 | 5-11 s | Motivo ou credencial | 14 a 16 | "Eu tenho cabelo fino e liso, então eu já testei de tudo e nada segurava, né?" |
 | 11-18 s | Demonstração presa ao objeto | 14 a 16 | "Primeira coisa: você enrola a franja pra trás nesse rolinho aqui e prende assim, ó." |
-| 18-24 s | Resultado, chamada ao público e pedido | 12 a 14 | "Gente, olha como fica. Sem secador e sem chapinha, e dura o dia inteiro, tá?" |
+| 18-24 s | Resultado, chamada ao público e indicação | 12 a 14 | "Gente, olha como fica. Sem secador e sem chapinha, e dura o dia inteiro, tá?" |
 | 24-27 s | Veredito, uma fala curta | 5 a 8 | "Simples assim, me conta se você já sabia." |
 | 27-30 s | Sem fala | 0 | Ela sorri e guarda o rolinho. |
 
